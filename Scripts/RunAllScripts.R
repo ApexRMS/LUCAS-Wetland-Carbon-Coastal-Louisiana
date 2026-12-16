@@ -2,7 +2,7 @@
 # ApexRMS
 # Nov 2025
 
-rootPath <- "E:/gitprojects/LUCAS-Wetland-Carbon-Coastal-Louisiana/"
+rootPath <- "D:/Barataria/LUCAS-Wetland-Carbon-Coastal-Louisiana/"
 scriptsPath <- paste0(rootPath, "Scripts/")
 
 varsKeep <- c("scriptsPath", "varsKeep", "rootPath")
